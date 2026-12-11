@@ -1,4 +1,4 @@
-# Hello! My name is Ryan 👋
+# Hello! My name is Ryan!
 
 I program in **x86 Assembly** and **C**.
 
