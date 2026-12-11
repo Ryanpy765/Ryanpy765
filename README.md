@@ -10,10 +10,12 @@ I have intermediate knowledge of **Operating Systems** and **Computer Architectu
   <img src="https://gitshine.com/api/top-langs/?username=Ryanpy765&layout=compact&theme=tokyonight&langs_count=6&hide=C%23,Makefile,Linker%20Script">
 </p>
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="55" height="55" alt="C">
-  <img src="https://img.shields.io/badge/x86_Assembly-007ACC?style=for-the-badge&logo=assemblyscript&logoColor=white" height="35" alt="x86 Assembly">
-</p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"
+       width="60" height="60" alt="C">
 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nasm/nasm-original.svg"
+       width="60" height="60" alt="NASM">
+</p>
 ### Areas of Interest
 - Operating System Development
 - Processor Architecture
