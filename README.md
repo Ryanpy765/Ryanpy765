@@ -9,6 +9,7 @@ I have intermediate knowledge of **Operating Systems** and **Computer Architectu
 <p align="left">
   <img src="https://gitshine.com/api/top-langs/?username=Ryanpy765&layout=compact&theme=tokyonight&langs_count=6&hide=C%23,Makefile,Linker%20Script">
 </p>
+
 <p align="left">
   <img src="./images/ASMLOGO.png" width="65" height="100" alt="Assembly">
   <img src="./images/clogo.png" width="65" height="65" alt="C">
