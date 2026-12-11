@@ -13,7 +13,7 @@ I have intermediate knowledge of **Operating Systems** and **Computer Architectu
 
 <p align="left">
   <img src="./images/ASMLOGO.png" width="65" height="100" alt="Assembly">
-  <img src="./images/clogo.png" width="65" height="65" alt="C">
+  <img src="./images/clogo.png" width="65" height="45" alt="C">
 </p>
 
 ### Areas of Interest
