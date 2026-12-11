@@ -9,14 +9,12 @@ I have intermediate knowledge of **Operating Systems** and **Computer Architectu
 <p align="left">
   <img src="https://gitshine.com/api/top-langs/?username=Ryanpy765&layout=compact&theme=tokyonight&langs_count=6&hide=C%23,Makefile,Linker%20Script">
 </p>
+<h3>Technologies</h3>
+
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"
-       width="60" height="60" alt="C">
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nasm/nasm-original.svg"
-       width="60" height="60" alt="NASM">
+  <img src="./images/ASMLOGO.png" width="65" height="65" alt="Assembly">
+  <img src="./images/clogo.png" width="65" height="65" alt="C">
 </p>
-
 ### Areas of Interest
 - Operating System Development
 - Processor Architecture
