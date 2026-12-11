@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hello! My name is Ryan 👋
 
-<!--
-**Ryanpy765/Ryanpy765** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I program in **x86 Assembly** and **C**.
 
-Here are some ideas to get you started:
+I have intermediate knowledge of **Operating Systems** and **Computer Architecture**, with a strong interest in low-level programming, x86_64 architecture, and kernel development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies
+- x86 / x86_64 Assembly
+- C
+
+### Areas of Interest
+- Operating System Development
+- Processor Architecture
+- Kernel Development
+- Low-Level Programming
