@@ -7,7 +7,7 @@ I have intermediate knowledge of **Operating Systems** and **Computer Architectu
 <h2>My Languages</h2>
 
 <p align="left">
-  <img src="https://gitshine.com/api/top-langs/?username=Ryanpy765&layout=compact&theme=tokyonight&langs_count=6">
+  <img src="https://gitshine.com/api/top-langs/?username=Ryanpy765&layout=compact&theme=tokyonight&langs_count=6&hide=C%23">
 </p>
 
 ### Areas of Interest
